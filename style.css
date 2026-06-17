@@ -1,0 +1,488 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+    color:#222;
+}
+
+/* Header */
+
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 12%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#323030;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    transition:.3s;
+}
+
+.logo:hover{
+    color:orangered;
+    transform:scale(1.1);
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    transition:.3s;
+}
+
+.navbar a:hover{
+    color:orangered;
+}
+
+.contact{
+    background:white;
+    padding:10px 20px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.contact a{
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+}
+
+.contact:hover{
+    background:orangered;
+    transform:scale(1.05);
+}
+
+.contact:hover a{
+    color:white;
+}
+
+/* Home */
+
+.home{
+    min-height:100vh;
+    padding:120px 12% 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.home-content{
+    flex:1;
+}
+
+.home-content h1{
+    font-size:55px;
+    margin:10px 0;
+}
+
+.home-content h3{
+    font-size:30px;
+}
+
+.home-content p{
+    margin-top:15px;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.home-content span{
+    color:orangered;
+}
+
+.home-img{
+    flex:1;
+    text-align:center;
+}
+
+.home-img img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow:0 0 25px orangered;
+}
+
+.hire-btn{
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    border-radius:8px;
+    background:orangered;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hire-btn:hover{
+    transform:translateY(-4px);
+}
+
+/* Sections */
+
+section{
+    scroll-margin-top:100px;
+}
+
+#about,
+#skills,
+#projects,
+#contact{
+    padding:100px 12%;
+}
+
+#about,
+#contact{
+    background:#f8f8f8;
+}
+
+#about h2,
+#skills h2,
+#projects h2,
+#contact h2{
+    text-align:center;
+    font-size:42px;
+    color:orangered;
+    margin-bottom:40px;
+}
+
+#about p{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,.1);
+    line-height:1.8;
+}
+
+/* Skills */
+
+.skills-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.skill-card{
+    width:180px;
+    padding:30px 20px;
+    text-align:center;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px orangered;
+}
+
+.skill-card i{
+    font-size:60px;
+    color:orangered;
+    margin-bottom:15px;
+}
+
+/* Projects */
+
+.project-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px orangered;
+}
+
+.project-card h3{
+    margin-bottom:10px;
+}
+
+/* Contact */
+
+.contact-form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    outline:none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:orangered;
+}
+
+.contact-form button{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:orangered;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:black;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .home{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .home-content h1{
+        font-size:42px;
+    }
+
+    .home-img img{
+        width:280px;
+        height:280px;
+    }
+
+    .header{
+        flex-direction:column;
+        gap:15px;
+    }
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .navbar a{
+        margin:8px;
+    }
+
+    .home-content h1{
+        font-size:34px;
+    }
+
+    .home-content h3{
+        font-size:24px;
+    }
+
+    .home-content p{
+        font-size:16px;
+    }
+
+    .home-img img{
+        width:220px;
+        height:220px;
+    }
+
+    #about h2,
+    #skills h2,
+    #projects h2,
+    #contact h2{
+        font-size:32px;
+    }
+}
+/* =========================
+   Tablet Responsive
+========================= */
+
+@media screen and (max-width: 992px){
+
+    .header{
+        padding: 15px 5%;
+    }
+
+    .home{
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 40px;
+        padding: 140px 5% 50px;
+    }
+
+    .home-content{
+        width: 100%;
+    }
+
+    .home-img img{
+        width: 280px;
+        height: 280px;
+    }
+
+    .home-content h1{
+        font-size: 42px;
+    }
+
+    .home-content h3{
+        font-size: 24px;
+    }
+
+    .home-content p{
+        font-size: 16px;
+    }
+
+    .skills-container{
+        justify-content: center;
+    }
+
+    .skill-card{
+        width: 160px;
+    }
+}
+
+/* =========================
+   Mobile Responsive
+========================= */
+
+@media screen and (max-width: 768px){
+
+    .header{
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .navbar{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar a{
+        padding: 5px;
+        font-size: 14px;
+    }
+
+    .contact{
+        display: none;
+    }
+
+    .home{
+        padding-top: 180px;
+    }
+
+    .home-content h1{
+        font-size: 32px;
+    }
+
+    .home-content h3{
+        font-size: 20px;
+    }
+
+    .home-content p{
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .home-img img{
+        width: 220px;
+        height: 220px;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #contact{
+        padding: 80px 5%;
+    }
+
+    #about h2,
+    #skills h2,
+    #projects h2,
+    #contact h2{
+        font-size: 30px;
+    }
+
+    .skill-card{
+        width: 140px;
+        padding: 20px;
+    }
+
+    .skill-card i{
+        font-size: 45px;
+    }
+
+    .contact-form input,
+    .contact-form textarea{
+        font-size: 14px;
+    }
+
+    .contact-form button{
+        font-size: 16px;
+    }
+}
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media screen and (max-width: 480px){
+
+    .logo h2{
+        font-size: 22px;
+    }
+
+    .home-content h1{
+        font-size: 28px;
+    }
+
+    .home-content h3{
+        font-size: 18px;
+    }
+
+    .home-content p{
+        font-size: 14px;
+    }
+
+    .home-img img{
+        width: 180px;
+        height: 180px;
+    }
+
+    .skill-card{
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .project-card{
+        padding: 20px;
+    }
+}
